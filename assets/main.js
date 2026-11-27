@@ -298,8 +298,6 @@ const root = document.documentElement;
 const toggle = document.getElementById('themeToggle');
 const themeLabel = document.getElementById('themeLabel');
 const languageToggle = document.getElementById('languageToggle');
-const languageFlag = document.getElementById('languageFlag');
-const languageCode = document.getElementById('languageCode');
 let language = 'it';
 try {
   const savedLanguage = localStorage.getItem('language');
@@ -328,21 +326,30 @@ function applyLanguage(nextLanguage, announce = false) {
     const [attribute, key] = element.dataset.i18nAttr.split(':');
     element.setAttribute(attribute, translations[key][language]);
   });
-  const next = language === 'it' ? 'en' : 'it';
-  languageCode.textContent = next.toUpperCase();
-  languageFlag.src = `assets/flag-${next}.svg`;
-  languageToggle.lang = next;
-  languageToggle.setAttribute('aria-label', next === 'en' ? 'Switch to English' : "Passa all'italiano");
-  languageToggle.title = next === 'en' ? 'Switch to English' : "Passa all'italiano";
+  languageToggle.setAttribute('aria-checked', String(language === 'en'));
+  languageToggle.setAttribute('aria-label', language === 'en' ? 'English language' : 'Lingua inglese');
+  languageToggle.title = language === 'en' ? 'Switch to Italian' : "Passa all'inglese";
   updateThemeButton();
   if (announce) {
     document.getElementById('languageStatus').textContent = language === 'en' ? 'Language: English' : 'Lingua: italiano';
   }
 }
 
-languageToggle.addEventListener('click', () => {
-  applyLanguage(language === 'it' ? 'en' : 'it', true);
+function selectLanguage(nextLanguage) {
+  applyLanguage(nextLanguage, true);
   try { localStorage.setItem('language', language); } catch (_) { /* Keep switching without persistence. */ }
+}
+languageToggle.addEventListener('click', () => {
+  selectLanguage(language === 'it' ? 'en' : 'it');
+});
+languageToggle.addEventListener('keydown', event => {
+  if (event.key === 'Enter') {
+    event.preventDefault();
+    if (!event.repeat) selectLanguage(language === 'it' ? 'en' : 'it');
+  } else if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault();
+    selectLanguage(event.key === 'ArrowRight' ? 'en' : 'it');
+  }
 });
 toggle.addEventListener('click', () => {
   root.classList.toggle('light');

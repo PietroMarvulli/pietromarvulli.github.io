@@ -12,13 +12,13 @@ Per un server locale: `python -m http.server 8000`, poi visitare http://localhos
 - Testi, progetti, esperienze e pubblicazioni: `index.html`.
 - Colori, layout responsive e stampa: `assets/style.css`.
 - Tema chiaro/scuro e lingua IT/EN persistenti: `assets/main.js`.
-- Traduzioni: dizionario `translations` in `assets/main.js` e attributi `data-i18n` / `data-i18n-attr` in `index.html`. La lingua iniziale e italiana; il pulsante mostra la lingua di destinazione. Il PDF del CV resta in italiano.
+- Traduzioni: dizionario `translations` in `assets/main.js` e attributi `data-i18n` / `data-i18n-attr` in `index.html`. La lingua iniziale e italiana; lo switch mostra entrambe le bandiere e il cursore indica la lingua attiva. Il PDF del CV resta in italiano.
 - Foto: sostituire `assets/portrait-placeholder.svg` con una foto e aggiornare il percorso e il testo alternativo dell'immagine in `index.html`; rimuovere lo span `portrait-label`.
 - CV: sostituire `CV_Marvulli.pdf` mantenendo il nome, oppure aggiornare il link e il workflow.
 
 ## GitHub Pages
 
-Repository consigliato per il sito personale: `PietroMarvulli/PietroMarvulli.github.io`.
+Repository consigliato per il sito personale: `PietroMarvulli/pietromarvulli.github.io`.
 
 1. Creare il repository su GitHub e caricare questi file sul branch `main`, inclusa la cartella `.github`.
 2. In Settings > Pages scegliere **GitHub Actions** come origine.
@@ -43,4 +43,6 @@ I testi bilingui si modificano nel dizionario `translations` di `assets/main.js`
 
 `index.html` contiene i testi italiani iniziali, visibili prima del caricamento JavaScript: mantenerli allineati alle traduzioni. Contiene anche nome, titoli delle pubblicazioni, URL e struttura delle sezioni. Gli attributi `data-i18n` indicano la chiave del dizionario usata per ciascun testo.
 
-Il pulsante lingua mostra solo la bandiera della lingua di destinazione: Regno Unito per passare all'inglese, Italia per passare all'italiano. Il codice resta disponibile alle tecnologie assistive. Le bandiere sono SVG locali e funzionano anche sui sistemi che non mostrano le emoji delle bandiere.
+Lo switch lingua mostra entrambe le bandiere: cursore a sinistra per italiano, a destra per inglese. Si usa con click, Invio, Spazio e frecce destra/sinistra. Le bandiere sono SVG locali e funzionano anche sui sistemi che non mostrano le emoji delle bandiere.
+
+Il sito ha un solo punto di ingresso, `index.html`, e una sola pubblicazione. Le due lingue condividono la stessa pagina. I parametri `?v=` dei file CSS/JS servono solo ad aggiornare la cache.
