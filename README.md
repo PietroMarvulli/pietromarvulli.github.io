@@ -1,6 +1,6 @@
 # Pietro Maria Marvulli — Personal website
 
-Sito personale statico in italiano, basato sui contenuti di `CV_Marvulli.pdf`.
+Sito personale statico in italiano e inglese, basato sui contenuti di `CV_Marvulli.pdf`.
 
 ## Avvio
 
@@ -11,7 +11,8 @@ Per un server locale: `python -m http.server 8000`, poi visitare http://localhos
 
 - Testi, progetti, esperienze e pubblicazioni: `index.html`.
 - Colori, layout responsive e stampa: `assets/style.css`.
-- Tema chiaro/scuro persistente: `assets/main.js`.
+- Tema chiaro/scuro e lingua IT/EN persistenti: `assets/main.js`.
+- Traduzioni: dizionario `translations` in `assets/main.js` e attributi `data-i18n` / `data-i18n-attr` in `index.html`. La lingua iniziale e italiana; il pulsante mostra la lingua di destinazione. Il PDF del CV resta in italiano.
 - Foto: sostituire `assets/portrait-placeholder.svg` con una foto e aggiornare il percorso e il testo alternativo dell'immagine in `index.html`; rimuovere lo span `portrait-label`.
 - CV: sostituire `CV_Marvulli.pdf` mantenendo il nome, oppure aggiornare il link e il workflow.
 

@@ -4,3 +4,16 @@
 @media(min-width:1000px){.hero{min-height:455px}}@media(max-width:900px){.nav-links{gap:.8rem}.nav-links>a{font-size:.8125rem}.hero{grid-template-columns:220px 1fr;gap:2rem}.theme-toggle span{display:none}.theme-toggle{width:38px;height:38px;padding:0}}@media(max-width:680px){html{scroll-padding-top:140px}.navigation{flex-wrap:wrap;gap:.75rem;padding:.8rem 0}.brand{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;width:100%}.nav-links{width:100%;justify-content:space-between;gap:.5rem}.nav-links>a{font-size:.875rem}.hero{grid-template-columns:1fr;gap:1.75rem;padding:2.5rem 0}.portrait{width:195px;margin-inline:auto}.hero .hello{text-align:center}.chips,.hero-links{justify-content:center}.eyebrow{font-size:.8125rem}h1{font-size:2.25rem}.lead{font-size:1rem}.grid-2{grid-template-columns:1fr}section{padding:2rem 0}.card,.about-card{padding:1.2rem}.timeline{padding-left:1.5rem}.timeline-item::before{left:-22px}.note{margin-left:1.5rem;padding-left:1rem}.contact-card{grid-template-columns:1fr;gap:1.25rem}.contact-card>.button{justify-self:start}footer{flex-direction:column;align-items:flex-start}.section-heading{margin-bottom:.7rem}.section-heading h2{margin-bottom:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.site-header,.hero-links,.contact-card>.button,footer>a,.skip-link{display:none}body{background:#fff;color:#111;font-size:10pt}h1,h2,h3,strong{color:#111}.card{box-shadow:none;border-color:#bbb;background:#fff;break-inside:avoid}.container{width:100%}.hero{padding:1rem 0;grid-template-columns:150px 1fr}.portrait{width:150px}section{padding:1rem 0}.meta,.date,.project p,.lead,.doi{color:#333}a{color:#111}.tags span,.chip{background:#fff;border-color:#bbb}}
+/* Language and appearance controls stay together at every viewport size. */
+[hidden]{display:none!important}
+.nav-actions{display:flex;align-items:center;gap:.5rem;flex-shrink:0}
+.language-toggle{min-width:42px;min-height:38px;padding:.5rem .65rem;color:var(--brand)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(max-width:680px){
+ .navigation{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem .5rem}
+ .brand{display:block;width:auto;font-size:.95rem}
+ .location{display:block}
+ .nav-links{grid-column:1/-1;grid-row:2;min-width:0;gap:.5rem}
+ .nav-actions{grid-column:2;grid-row:1}
+ .date{white-space:normal}
+}

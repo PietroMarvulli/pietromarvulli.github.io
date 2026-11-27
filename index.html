@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark light">
-  <title>Pietro Maria Marvulli · AI Engineer &amp; PhD Researcher</title>
-  <meta name="description" content="Pietro Maria Marvulli, AI Engineer e dottorando in Autonomous Systems al Politecnico di Bari. Deep learning, computer vision e intelligenza artificiale per la medicina.">
+  <title>Pietro Maria Marvulli · AI Engineer & PhD Researcher</title>
+  <meta name="description" content="Pietro Maria Marvulli, AI Engineer e dottorando in Autonomous Systems al Politecnico di Bari. Deep learning, computer vision e intelligenza artificiale per la medicina." data-i18n-attr="content:description">
   <meta property="og:title" content="Pietro Maria Marvulli · AI Engineer &amp; PhD Researcher">
-  <meta property="og:description" content="Machine learning, computer vision e AI per la medicina. Esperienze, progetti e pubblicazioni.">
+  <meta property="og:description" content="Machine learning, computer vision e AI per la medicina. Esperienze, progetti e pubblicazioni." data-i18n-attr="content:ogDescription">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -19,70 +19,74 @@
   <script src="assets/main.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Vai al contenuto</a>
+  <a class="skip-link" href="#main"><span data-i18n="skip">Vai al contenuto</span></a>
   <header class="site-header">
-    <nav class="container navigation" aria-label="Navigazione principale">
-      <a class="brand" href="#home">Pietro Maria Marvulli<span class="location">Bari, Italia</span></a>
+    <nav class="container navigation" aria-label="Navigazione principale" data-i18n-attr="aria-label:navLabel">
+      <a class="brand" href="#home">Pietro Maria Marvulli<span class="location"><span data-i18n="location">Bari, Italia</span></span></a>
       <div class="nav-links">
-        <a href="#about">Profilo</a><a href="#experience">Esperienza</a><a href="#publications">Pubblicazioni</a><a href="#contact">Contatti</a>
-        <button class="button theme-toggle" id="themeToggle" type="button" aria-label="Attiva tema chiaro" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span id="themeLabel">Tema chiaro</span></button>
+        <a href="#about"><span data-i18n="about">Profilo</span></a><a href="#experience"><span data-i18n="experience">Esperienza</span></a><a href="#publications"><span data-i18n="publications">Pubblicazioni</span></a><a href="#contact"><span data-i18n="contact">Contatti</span></a>
+      </div>
+      <div class="nav-actions">
+        <button class="button theme-toggle" id="themeToggle" type="button" aria-label="Attiva tema chiaro" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="4"/></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></path></svg><span id="themeLabel">Tema chiaro</span></button>
+        <button class="button language-toggle" id="languageToggle" type="button" aria-label="Switch to English" lang="en" hidden>EN</button>
       </div>
     </nav>
   </header>
+  <span class="sr-only" id="languageStatus" role="status" aria-live="polite"></span>
   <main class="container" id="main">
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="portrait"><img src="assets/portrait-placeholder.svg" alt="Segnaposto per la foto di Pietro Maria Marvulli" width="280" height="300"><span class="portrait-label">Spazio per la foto</span></div>
+      <div class="portrait"><img src="assets/portrait-placeholder.svg" alt="Segnaposto per la foto di Pietro Maria Marvulli" width="280" height="300" data-i18n-attr="alt:photoAlt"><span class="portrait-label"><span data-i18n="photo">Spazio per la foto</span></span></div>
       <div class="hello">
         <p class="eyebrow">AI ENGINEER · PHD RESEARCHER</p>
-        <h1 id="hero-title">Ciao, sono<br><span>Pietro Maria Marvulli.</span></h1>
-        <p class="lead">Sviluppo modelli di intelligenza artificiale per la medicina, dalla ricerca all’applicazione clinica. Mi occupo di deep learning, computer vision e predizione multimodale.</p>
-        <div class="chips" aria-label="Aree di ricerca"><span class="chip">Medical AI</span><span class="chip">Computer Vision</span><span class="chip">Deep Learning</span><span class="chip">Multimodal Learning</span></div>
-        <div class="hero-links"><a class="button primary" href="CV_Marvulli.pdf" download>Scarica il CV <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 16v4h14v-4M12 3v11m-4-4 4 4 4-4"/></svg></a><a class="button" href="https://github.com/PietroMarvulli" target="_blank" rel="noopener noreferrer">GitHub</a><a class="button" href="https://www.linkedin.com/in/pietro-marvulli-phd" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="icon-link" href="mailto:p.marvulli@phd.poliba.it" aria-label="Invia una email"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 6 9 7 9-7"/></svg></a></div>
+        <h1 id="hero-title"><span data-i18n="hello">Ciao, sono</span><br><span>Pietro Maria Marvulli.</span></h1>
+        <p class="lead"><span data-i18n="lead">Sviluppo modelli di intelligenza artificiale per la medicina, dalla ricerca all’applicazione clinica. Mi occupo di deep learning, computer vision e predizione multimodale.</span></p>
+        <div class="chips" aria-label="Aree di ricerca" data-i18n-attr="aria-label:researchLabel"><span class="chip">Medical AI</span><span class="chip">Computer Vision</span><span class="chip">Deep Learning</span><span class="chip">Multimodal Learning</span></div>
+        <div class="hero-links"><a class="button primary" href="CV_Marvulli.pdf" download><span data-i18n="cv">Scarica il CV</span> <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 16v4h14v-4M12 3v11m-4-4 4 4 4-4"/></path></svg></a><a class="button" href="https://github.com/PietroMarvulli" target="_blank" rel="noopener noreferrer">GitHub</a><a class="button" href="https://www.linkedin.com/in/pietro-marvulli-phd" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="icon-link" href="mailto:p.marvulli@phd.poliba.it" aria-label="Invia una email" data-i18n-attr="aria-label:emailLabel"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/></rect><path d="m3 6 9 7 9-7"/></path></svg></a></div>
       </div>
     </section>
     <section id="about" aria-labelledby="about-title">
-      <h2 id="about-title">Profilo</h2>
-      <div class="card about-card"><p>Sono un <strong>AI Engineer e dottorando in Autonomous Systems al Politecnico di Bari</strong>, con una specializzazione in machine learning e deep learning per l’analisi di dati medicali. Sviluppo, valuto e confronto modelli di computer vision e predizione multimodale, integrandoli in contesti clinici reali, sia in tempo reale sia offline.</p><p>La mia esperienza di ricerca comprende un periodo al <strong>Netherlands Cancer Institute di Amsterdam</strong>, dedicato alla segmentazione vascolare su ecografie intraoperatorie. Lavoro con Python e PyTorch, training e inferenza su GPU e strumenti per rendere gli esperimenti tracciabili e confrontabili.</p></div>
+      <h2 id="about-title"><span data-i18n="about">Profilo</span></h2>
+      <div class="card about-card"><p><span data-i18n="intro">Sono un</span> <strong><span data-i18n="role">AI Engineer e dottorando in Autonomous Systems al Politecnico di Bari</span></strong><span data-i18n="profile1">, con una specializzazione in machine learning e deep learning per l’analisi di dati medicali. Sviluppo, valuto e confronto modelli di computer vision e predizione multimodale, integrandoli in contesti clinici reali, sia in tempo reale sia offline.</span></p><p><span data-i18n="profile2">La mia esperienza di ricerca comprende un periodo al</span> <strong><span data-i18n="nki">Netherlands Cancer Institute di Amsterdam</span></strong><span data-i18n="profile3">, dedicato alla segmentazione vascolare su ecografie intraoperatorie. Lavoro con Python e PyTorch, training e inferenza su GPU e strumenti per rendere gli esperimenti tracciabili e confrontabili.</span></p></div>
     </section>
     <section id="experience" aria-labelledby="experience-title">
-      <h2 id="experience-title">Esperienza</h2>
+      <h2 id="experience-title"><span data-i18n="experience">Esperienza</span></h2>
       <div class="timeline">
-        <article class="timeline-item"><div class="card"><div class="entry-top"><span class="meta">Politecnico di Bari · Bari, Italia</span><span class="date">Nov 2023 – oggi</span></div><h3>Dottorando di ricerca · Autonomous Systems</h3><ul><li>Sviluppo, addestramento e valutazione di modelli AI per l’analisi di dati medicali: classificazione, object detection e segmentazione.</li><li>Benchmarking con metriche quantitative e test statistici in progetti di ricerca multidisciplinari.</li></ul><div class="tags"><span>Python</span><span>Deep Learning</span><span>Medical Imaging</span></div></div></article>
-        <article class="timeline-item"><div class="card"><div class="entry-top"><span class="meta">Netherlands Cancer Institute · Amsterdam, Paesi Bassi</span><span class="date">Set 2025 – Mar 2026</span></div><h3>Visiting PhD Researcher · Image Guided Surgery</h3><ul><li>Sviluppo di metodi deep learning per la segmentazione vascolare in tempo reale su ecografie intraoperatorie acquisite in un contesto clinico reale.</li><li>Integrazione della segmentazione in workflow di ricostruzione ecografica tracciata e valutazione dei modelli anatomici ottenuti.</li></ul><div class="tags"><span>Ultrasound</span><span>Real-time Segmentation</span><span>Image Guided Surgery</span></div></div></article>
-        <article class="timeline-item"><div class="card"><div class="entry-top"><span class="meta">Politecnico di Bari · Collaborazione COMAU</span><span class="date">Giu 2023 – Ott 2023</span></div><h3>Borsa di ricerca · IIoT e architetture cloud</h3><p>Ricerca in un progetto università–industria su Industrial Internet of Things e architetture cloud a supporto di servizi SaaS cloud-native.</p><div class="tags"><span>IIoT</span><span>Cloud Architecture</span><span>SaaS</span></div></div></article>
+        <article class="timeline-item"><div class="card"><div class="entry-top"><span class="meta"><span data-i18n="bariOrg">Politecnico di Bari · Bari, Italia</span></span><span class="date"><span data-i18n="phdDate">Nov 2023 – oggi</span></span></div><h3><span data-i18n="phdRole">Dottorando di ricerca · Autonomous Systems</span></h3><ul><li><span data-i18n="phd1">Sviluppo, addestramento e valutazione di modelli AI per l’analisi di dati medicali: classificazione, object detection e segmentazione.</span></li><li><span data-i18n="phd2">Benchmarking con metriche quantitative e test statistici in progetti di ricerca multidisciplinari.</span></li></ul><div class="tags"><span>Python</span><span>Deep Learning</span><span>Medical Imaging</span></div></div></article>
+        <article class="timeline-item"><div class="card"><div class="entry-top"><span class="meta"><span data-i18n="nkiOrg">Netherlands Cancer Institute · Amsterdam, Paesi Bassi</span></span><span class="date"><span data-i18n="nkiDate">Set 2025 – Mar 2026</span></span></div><h3>Visiting PhD Researcher · Image Guided Surgery</h3><ul><li><span data-i18n="nki1">Sviluppo di metodi deep learning per la segmentazione vascolare in tempo reale su ecografie intraoperatorie acquisite in un contesto clinico reale.</span></li><li><span data-i18n="nki2">Integrazione della segmentazione in workflow di ricostruzione ecografica tracciata e valutazione dei modelli anatomici ottenuti.</span></li></ul><div class="tags"><span>Ultrasound</span><span>Real-time Segmentation</span><span>Image Guided Surgery</span></div></div></article>
+        <article class="timeline-item"><div class="card"><div class="entry-top"><span class="meta"><span data-i18n="comauOrg">Politecnico di Bari · Collaborazione COMAU</span></span><span class="date"><span data-i18n="comauDate">Giu 2023 – Ott 2023</span></span></div><h3><span data-i18n="comauRole">Borsa di ricerca · IIoT e architetture cloud</span></h3><p><span data-i18n="comauDescription">Ricerca in un progetto università–industria su Industrial Internet of Things e architetture cloud a supporto di servizi SaaS cloud-native.</span></p><div class="tags"><span>IIoT</span><span>Cloud Architecture</span><span>SaaS</span></div></div></article>
       </div>
     </section>
     <section id="education" aria-labelledby="education-title">
-      <h2 id="education-title">Formazione</h2>
+      <h2 id="education-title"><span data-i18n="education">Formazione</span></h2>
       <div class="timeline">
-        <article class="timeline-item"><div class="card"><div class="entry-top"><span class="meta">Politecnico di Bari</span><span class="date">Nov 2023 – Gen 2027 (previsto)</span></div><h3>Dottorato in Autonomous Systems</h3><p>Ricerca in intelligenza artificiale, machine learning e applicazioni medicali.</p></div></article>
-        <article class="timeline-item"><div class="card"><div class="entry-top"><span class="meta">Politecnico di Bari</span><span class="date">2023</span></div><h3>Laurea magistrale in Ingegneria dei Sistemi Medicali</h3><p>110/110 e lode.</p></div></article>
-        <article class="timeline-item"><div class="card"><div class="entry-top"><span class="meta">Politecnico di Bari</span><span class="date">2020</span></div><h3>Laurea triennale in Ingegneria dei Sistemi Medicali</h3></div></article>
+        <article class="timeline-item"><div class="card"><div class="entry-top"><span class="meta">Politecnico di Bari</span><span class="date"><span data-i18n="phdEducationDate">Nov 2023 – Gen 2027 (previsto)</span></span></div><h3><span data-i18n="phdDegree">Dottorato in Autonomous Systems</span></h3><p><span data-i18n="phdDescription">Ricerca in intelligenza artificiale, machine learning e applicazioni medicali.</span></p></div></article>
+        <article class="timeline-item"><div class="card"><div class="entry-top"><span class="meta">Politecnico di Bari</span><span class="date">2023</span></div><h3><span data-i18n="masters">Laurea magistrale in Ingegneria dei Sistemi Medicali</span></h3><p><span data-i18n="honors">110/110 e lode.</span></p></div></article>
+        <article class="timeline-item"><div class="card"><div class="entry-top"><span class="meta">Politecnico di Bari</span><span class="date">2020</span></div><h3><span data-i18n="bachelors">Laurea triennale in Ingegneria dei Sistemi Medicali</span></h3></div></article>
       </div>
-      <div class="note"><strong>Esperienza internazionale</strong><p>Erasmus+ · Universidad de Sevilla, 2021.</p><strong>Abilitazione professionale</strong><p>Ingegnere dell’Informazione, Sezione A · Esame di Stato, dicembre 2023.</p></div>
+      <div class="note"><strong><span data-i18n="international">Esperienza internazionale</span></strong><p>Erasmus+ · Universidad de Sevilla, 2021.</p><strong><span data-i18n="qualification">Abilitazione professionale</span></strong><p><span data-i18n="qualificationDescription">Ingegnere dell’Informazione, Sezione A · Esame di Stato, dicembre 2023.</span></p></div>
     </section>
     <section id="skills" aria-labelledby="skills-title">
-      <h2 id="skills-title">Competenze</h2>
+      <h2 id="skills-title"><span data-i18n="skills">Competenze</span></h2>
       <div class="grid grid-2">
-        <article class="card"><h3>Machine Learning &amp; Deep Learning</h3><div class="tags"><span>PyTorch</span><span>TensorFlow / Keras</span><span>scikit-learn</span><span>Hugging Face</span><span>OpenCV</span><span>Training e inferenza GPU</span></div></article>
-        <article class="card"><h3>Programmazione &amp; Dati</h3><div class="tags"><span>Python</span><span>C++</span><span>SQL</span><span>Java</span><span>NumPy</span><span>pandas</span><span>Hadoop</span><span>Apache Spark</span></div></article>
-        <article class="card"><h3>Sviluppo &amp; Esperimenti</h3><div class="tags"><span>Git</span><span>Linux</span><span>Docker</span><span>FastAPI</span><span>Spring</span><span>MLflow</span><span>Weights &amp; Biases</span></div></article>
-        <article class="card"><h3>Lingue</h3><dl class="languages"><div><dt>Italiano</dt><dd>Madrelingua</dd></div><div><dt>Inglese</dt><dd>B2</dd></div><div><dt>Spagnolo</dt><dd>B1</dd></div></dl></article>
+        <article class="card"><h3>Machine Learning &amp; Deep Learning</h3><div class="tags"><span>PyTorch</span><span>TensorFlow / Keras</span><span>scikit-learn</span><span>Hugging Face</span><span>OpenCV</span><span><span data-i18n="gpu">Training e inferenza GPU</span></span></div></article>
+        <article class="card"><h3><span data-i18n="programming">Programmazione &amp; Dati</span></h3><div class="tags"><span>Python</span><span>C++</span><span>SQL</span><span>Java</span><span>NumPy</span><span>pandas</span><span>Hadoop</span><span>Apache Spark</span></div></article>
+        <article class="card"><h3><span data-i18n="development">Sviluppo &amp; Esperimenti</span></h3><div class="tags"><span>Git</span><span>Linux</span><span>Docker</span><span>FastAPI</span><span>Spring</span><span>MLflow</span><span>Weights &amp; Biases</span></div></article>
+        <article class="card"><h3><span data-i18n="languages">Lingue</span></h3><dl class="languages"><div><dt><span data-i18n="italian">Italiano</span></dt><dd><span data-i18n="native">Madrelingua</span></dd></div><div><dt><span data-i18n="english">Inglese</span></dt><dd>B2</dd></div><div><dt><span data-i18n="spanish">Spagnolo</span></dt><dd>B1</dd></div></dl></article>
       </div>
     </section>
     <section id="projects" aria-labelledby="projects-title">
-      <div class="section-heading"><h2 id="projects-title">Progetti di ricerca</h2><a href="https://github.com/PietroMarvulli" target="_blank" rel="noopener noreferrer">Profilo GitHub</a></div>
+      <div class="section-heading"><h2 id="projects-title"><span data-i18n="projects">Progetti di ricerca</span></h2><a href="https://github.com/PietroMarvulli" target="_blank" rel="noopener noreferrer"><span data-i18n="github">Profilo GitHub</span></a></div>
       <div class="grid grid-2">
-        <article class="card project"><span class="project-label">ULTRASOUND · COMPUTER VISION</span><h3>Segmentazione vascolare in tempo reale</h3><p>Modelli deep learning su ecografie intraoperatorie acquisite in un contesto clinico reale, integrati in workflow di ricostruzione ecografica tracciata.</p></article>
-        <article class="card project"><span class="project-label">MULTIMODAL LEARNING</span><h3>Modellazione predittiva multimodale</h3><p>Integrazione di dati clinici, radiomici e caratteristiche delle immagini per la predizione terapeutica.</p></article>
-        <article class="card project"><span class="project-label">GENERATIVE AI · CT IMAGING</span><h3>Riduzione degli artefatti CT</h3><p>Applicazione di reti generative avversarie alla riduzione degli artefatti metallici nelle immagini CT.</p></article>
-        <article class="card project"><span class="project-label">SURGICAL AI</span><h3>Segmentazione in chirurgia robot-assistita</h3><p>Valutazione di Transformer e reti convoluzionali per la segmentazione semantica di video per la chirurgia robotica.</p></article>
-        <article class="card project"><span class="project-label">EXPLAINABLE AI</span><h3>Analisi di sopravvivenza</h3><p>Utilizzo di Explainable AI per il confronto tra modelli di sopravvivenza in ambito sanitario.</p></article>
-        <article class="card project"><span class="project-label">NEPHROLOGY · MEDICAL DATA</span><h3>Segmentazione renale e bioinformatica</h3><p>Modelli supervisionati per la segmentazione automatica del parenchima renale ed elaborazione di dati bioinformatici e clinici con Python e MATLAB.</p></article>
+        <article class="card project"><span class="project-label">ULTRASOUND · COMPUTER VISION</span><h3><span data-i18n="vascular">Segmentazione vascolare in tempo reale</span></h3><p><span data-i18n="vascularDescription">Modelli deep learning su ecografie intraoperatorie acquisite in un contesto clinico reale, integrati in workflow di ricostruzione ecografica tracciata.</span></p></article>
+        <article class="card project"><span class="project-label">MULTIMODAL LEARNING</span><h3><span data-i18n="multimodal">Modellazione predittiva multimodale</span></h3><p><span data-i18n="multimodalDescription">Integrazione di dati clinici, radiomici e caratteristiche delle immagini per la predizione terapeutica.</span></p></article>
+        <article class="card project"><span class="project-label">GENERATIVE AI · CT IMAGING</span><h3><span data-i18n="ct">Riduzione degli artefatti CT</span></h3><p><span data-i18n="ctDescription">Applicazione di reti generative avversarie alla riduzione degli artefatti metallici nelle immagini CT.</span></p></article>
+        <article class="card project"><span class="project-label">SURGICAL AI</span><h3><span data-i18n="surgery">Segmentazione in chirurgia robot-assistita</span></h3><p><span data-i18n="surgeryDescription">Valutazione di Transformer e reti convoluzionali per la segmentazione semantica di video per la chirurgia robotica.</span></p></article>
+        <article class="card project"><span class="project-label">EXPLAINABLE AI</span><h3><span data-i18n="survival">Analisi di sopravvivenza</span></h3><p><span data-i18n="survivalDescription">Utilizzo di Explainable AI per il confronto tra modelli di sopravvivenza in ambito sanitario.</span></p></article>
+        <article class="card project"><span class="project-label">NEPHROLOGY · MEDICAL DATA</span><h3><span data-i18n="kidney">Segmentazione renale e bioinformatica</span></h3><p><span data-i18n="kidneyDescription">Modelli supervisionati per la segmentazione automatica del parenchima renale ed elaborazione di dati bioinformatici e clinici con Python e MATLAB.</span></p></article>
       </div>
     </section>
     <section id="publications" aria-labelledby="publications-title">
-      <h2 id="publications-title">Pubblicazioni</h2>
+      <h2 id="publications-title"><span data-i18n="publications">Pubblicazioni</span></h2>
       <div class="grid publications">
         <article class="card"><div class="entry-top"><span class="meta">Computerized Medical Imaging and Graphics</span><span class="date">2026</span></div><h3><a href="https://doi.org/10.1016/j.compmedimag.2025.102679" target="_blank" rel="noopener noreferrer">Multimodal framework for TACE treatment response prediction in patients with hepatocellular carcinoma.</a></h3><span class="doi">DOI: 10.1016/j.compmedimag.2025.102679</span></article>
         <article class="card"><div class="entry-top"><span class="meta">Respiration</span><span class="date">2026</span></div><h3><a href="https://doi.org/10.1159/000552344" target="_blank" rel="noopener noreferrer">Predictor of Mortality in Obstructive Sleep Apnea: Results of Explainable Deep Learning-Based Survival Analysis from a 15-Year Follow-Up.</a></h3><span class="doi">DOI: 10.1159/000552344</span></article>
@@ -92,11 +96,11 @@
       </div>
     </section>
     <section id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contatti</h2>
-      <div class="card contact-card"><div><h3>Parliamo di ricerca e intelligenza artificiale.</h3><p>Per contatti professionali e collaborazioni in AI, computer vision e applicazioni medicali.</p><a class="email" href="mailto:p.marvulli@phd.poliba.it">p.marvulli@phd.poliba.it</a><p class="contact-meta">Bari, Italia · <a href="tel:+393299850592">+39 329 985 0592</a></p></div><a class="button primary" href="mailto:p.marvulli@phd.poliba.it">Scrivimi</a></div>
+      <h2 id="contact-title"><span data-i18n="contact">Contatti</span></h2>
+      <div class="card contact-card"><div><h3><span data-i18n="contactTitle">Parliamo di ricerca e intelligenza artificiale.</span></h3><p><span data-i18n="contactDescription">Per contatti professionali e collaborazioni in AI, computer vision e applicazioni medicali.</span></p><a class="email" href="mailto:p.marvulli@phd.poliba.it">p.marvulli@phd.poliba.it</a><p class="contact-meta"><span data-i18n="contactLocation">Bari, Italia ·</span> <a href="tel:+393299850592">+39 329 985 0592</a></p></div><a class="button primary" href="mailto:p.marvulli@phd.poliba.it"><span data-i18n="write">Scrivimi</span></a></div>
     </section>
   </main>
-  <footer class="container"><p>© <span id="year">2026</span> Pietro Maria Marvulli</p><a href="#home">Torna all’inizio</a></footer>
+  <footer class="container"><p>© <span id="year">2026</span> Pietro Maria Marvulli</p><a href="#home"><span data-i18n="top">Torna all’inizio</span></a></footer>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Pietro Maria Marvulli","jobTitle":"AI Engineer / PhD Researcher","email":"p.marvulli@phd.poliba.it","affiliation":{"@type":"Organization","name":"Politecnico di Bari"},"sameAs":["https://github.com/PietroMarvulli","https://www.linkedin.com/in/pietro-marvulli-phd"],"address":{"@type":"PostalAddress","addressLocality":"Bari","addressCountry":"IT"}}</script>
 </body>
 </html>
