@@ -43,4 +43,4 @@ I testi bilingui si modificano nel dizionario `translations` di `assets/main.js`
 
 `index.html` contiene i testi italiani iniziali, visibili prima del caricamento JavaScript: mantenerli allineati alle traduzioni. Contiene anche nome, titoli delle pubblicazioni, URL e struttura delle sezioni. Gli attributi `data-i18n` indicano la chiave del dizionario usata per ciascun testo.
 
-Il pulsante lingua mostra la bandiera e il codice della lingua di destinazione: Regno Unito / EN per passare all'inglese, Italia / IT per passare all'italiano. Le bandiere sono SVG locali e funzionano anche sui sistemi che non mostrano le emoji delle bandiere.
+Il pulsante lingua mostra solo la bandiera della lingua di destinazione: Regno Unito per passare all'inglese, Italia per passare all'italiano. Il codice resta disponibile alle tecnologie assistive. Le bandiere sono SVG locali e funzionano anche sui sistemi che non mostrano le emoji delle bandiere.
