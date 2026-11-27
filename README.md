@@ -1,0 +1,38 @@
+# Pietro Maria Marvulli — Personal website
+
+Sito personale statico in italiano, basato sui contenuti di `CV_Marvulli.pdf`.
+
+## Avvio
+
+Aprire `index.html` nel browser. Non servono Node, npm o una compilazione.
+Per un server locale: `python -m http.server 8000`, poi visitare http://localhost:8000.
+
+## Personalizzazione
+
+- Testi, progetti, esperienze e pubblicazioni: `index.html`.
+- Colori, layout responsive e stampa: `assets/style.css`.
+- Tema chiaro/scuro persistente: `assets/main.js`.
+- Foto: sostituire `assets/portrait-placeholder.svg` con una foto e aggiornare il percorso e il testo alternativo dell'immagine in `index.html`; rimuovere lo span `portrait-label`.
+- CV: sostituire `CV_Marvulli.pdf` mantenendo il nome, oppure aggiornare il link e il workflow.
+
+## GitHub Pages
+
+Repository consigliato per il sito personale: `PietroMarvulli/PietroMarvulli.github.io`.
+
+1. Creare il repository su GitHub e caricare questi file sul branch `main`, inclusa la cartella `.github`.
+2. In Settings > Pages scegliere **GitHub Actions** come origine.
+3. Eseguire il workflow "Deploy to GitHub Pages" oppure effettuare un push su `main`.
+4. Il sito sarà disponibile su `https://pietromarvulli.github.io/` dopo il deploy.
+
+Il workflow pubblica solo HTML, assets e CV. I link relativi funzionano anche su un repository di progetto. Il repository remoto non viene creato automaticamente.
+
+## Riferimento grafico e sorgenti
+
+Sito di riferimento: https://guidosassaroli.github.io/
+Repository originale individuato: https://github.com/guidosassaroli/guidosassaroli.github.io (branch `master`).
+
+La repository originale non dichiara una licenza. Questa implementazione è stata scritta ex novo, riprendendone l'impostazione visiva: palette scura/chiara, Inter, accenti azzurri, schede, timeline, tag e navigazione sticky. Non include codice, fotografie o testi biografici dell'autore originale.
+
+Dati biografici, date, titoli e DOI provengono dal CV fornito. Non sono stati aggiunti risultati quantitativi, coautori o collegamenti a progetti non presenti nel CV. Il PDF resta disponibile integralmente tramite il pulsante di download.
+
+Google Fonts viene usato per Inter; in assenza di connessione è disponibile il font di sistema. Il sito non utilizza analytics, cookie applicativi o chiamate GitHub API. Il tema viene salvato nel localStorage del browser quando disponibile.
