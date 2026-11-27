@@ -2,8 +2,8 @@
 // Both languages are bundled: switching also works offline and from index.html.
 const translations = {
   "description": {
-    "it": "Pietro Maria Marvulli, AI Engineer e dottorando in Autonomous Systems al Politecnico di Bari. Deep learning, computer vision e intelligenza artificiale per la medicina.",
-    "en": "Pietro Maria Marvulli, AI Engineer and PhD researcher in Autonomous Systems at Politecnico di Bari. Deep learning, computer vision and artificial intelligence for medicine."
+    "it": "Pietro Marvulli, AI Engineer e dottorando in Autonomous Systems al Politecnico di Bari. Deep learning, computer vision e intelligenza artificiale per la medicina.",
+    "en": "Pietro Marvulli, AI Engineer and PhD researcher in Autonomous Systems at Politecnico di Bari. Deep learning, computer vision and artificial intelligence for medicine."
   },
   "ogDescription": {
     "it": "Machine learning, computer vision e AI per la medicina. Esperienze, progetti e pubblicazioni.",
@@ -38,8 +38,8 @@ const translations = {
     "en": "Contact"
   },
   "photoAlt": {
-    "it": "Segnaposto per la foto di Pietro Maria Marvulli",
-    "en": "Placeholder for a photo of Pietro Maria Marvulli"
+    "it": "Segnaposto per la foto di Pietro Marvulli",
+    "en": "Placeholder for a photo of Pietro Marvulli"
   },
   "photo": {
     "it": "Spazio per la foto",
@@ -298,6 +298,8 @@ const root = document.documentElement;
 const toggle = document.getElementById('themeToggle');
 const themeLabel = document.getElementById('themeLabel');
 const languageToggle = document.getElementById('languageToggle');
+const languageFlag = document.getElementById('languageFlag');
+const languageCode = document.getElementById('languageCode');
 let language = 'it';
 try {
   const savedLanguage = localStorage.getItem('language');
@@ -327,7 +329,8 @@ function applyLanguage(nextLanguage, announce = false) {
     element.setAttribute(attribute, translations[key][language]);
   });
   const next = language === 'it' ? 'en' : 'it';
-  languageToggle.textContent = next.toUpperCase();
+  languageCode.textContent = next.toUpperCase();
+  languageFlag.src = `assets/flag-${next}.svg`;
   languageToggle.lang = next;
   languageToggle.setAttribute('aria-label', next === 'en' ? 'Switch to English' : "Passa all'italiano");
   languageToggle.title = next === 'en' ? 'Switch to English' : "Passa all'italiano";

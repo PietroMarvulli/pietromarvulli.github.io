@@ -17,3 +17,6 @@
  .nav-actions{grid-column:2;grid-row:1}
  .date{white-space:normal}
 }
+
+.language-flag{display:block;width:22px;height:16px;object-fit:cover;border-radius:2px;box-shadow:0 0 0 1px var(--border);flex-shrink:0}
+.language-toggle{gap:.4rem}

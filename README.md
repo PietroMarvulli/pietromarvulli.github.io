@@ -1,4 +1,4 @@
-# Pietro Maria Marvulli — Personal website
+# Pietro Marvulli — Personal website
 
 Sito personale statico in italiano e inglese, basato sui contenuti di `CV_Marvulli.pdf`.
 
@@ -37,3 +37,10 @@ La repository originale non dichiara una licenza. Questa implementazione è stat
 Dati biografici, date, titoli e DOI provengono dal CV fornito. Non sono stati aggiunti risultati quantitativi, coautori o collegamenti a progetti non presenti nel CV. Il PDF resta disponibile integralmente tramite il pulsante di download.
 
 Google Fonts viene usato per Inter; in assenza di connessione è disponibile il font di sistema. Il sito non utilizza analytics, cookie applicativi o chiamate GitHub API. Il tema viene salvato nel localStorage del browser quando disponibile.
+## Modificare le scritte
+
+I testi bilingui si modificano nel dizionario `translations` di `assets/main.js`: ogni chiave contiene `it` per italiano ed `en` per inglese. Ad esempio `lead` e il testo introduttivo, `profile1` e una parte del profilo e `contactTitle` e il titolo dei contatti.
+
+`index.html` contiene i testi italiani iniziali, visibili prima del caricamento JavaScript: mantenerli allineati alle traduzioni. Contiene anche nome, titoli delle pubblicazioni, URL e struttura delle sezioni. Gli attributi `data-i18n` indicano la chiave del dizionario usata per ciascun testo.
+
+Il pulsante lingua mostra la bandiera e il codice della lingua di destinazione: Regno Unito / EN per passare all'inglese, Italia / IT per passare all'italiano. Le bandiere sono SVG locali e funzionano anche sui sistemi che non mostrano le emoji delle bandiere.
